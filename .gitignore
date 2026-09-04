@@ -17,8 +17,6 @@ api_key.txt
 *.key
 *.pem
 *.token
-.env
-.env.*
 .git-credentials
 
 # Large binaries & pre-compiled distributions
@@ -48,7 +46,6 @@ benchmarks/swe-rebench/__pycache__/
 .claude/
 .gemini/
 .idea/
-.vscode/
 *.swp
 *~
 
@@ -56,3 +53,4 @@ benchmarks/swe-rebench/__pycache__/
 .avo/
 .test_avo_tmp/
 .benchmark_tmp/
+config.bat
