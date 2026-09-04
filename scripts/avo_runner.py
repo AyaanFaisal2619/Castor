@@ -36,6 +36,8 @@ import re
 import time
 import urllib.request
 
+import utils.transport
+import utils.session
 BASE_URL = "http://localhost:18020/v1"
 MODEL = "qwen3.8-27b"
 
