@@ -17,8 +17,6 @@ api_key.txt
 *.key
 *.pem
 *.token
-.env
-.env.*
 .git-credentials
 
 # Large binaries & pre-compiled distributions
@@ -46,7 +44,6 @@ benchmarks/swe-rebench/__pycache__/
 .claude/
 .gemini/
 .idea/
-.vscode/
 *.swp
 *~
 
@@ -68,3 +65,4 @@ research/
 
 # Rust build artifacts
 target/
+config.bat
